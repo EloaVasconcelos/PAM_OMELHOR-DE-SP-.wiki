@@ -10,6 +10,12 @@
 > DUPLA: Eloá Vasconcelos de Macedo e Isabela Oliveira 
 
 ### ALTERAÇÕES 
+<BR>
+
+> Link da Wiki alterada : 
+https://github.com/EloaVasconcelos/PAM_OMELHOR-DE-SP-/wiki/LAYOUT-E-MAPA-DE-NAVEGA%C3%87%C3%83O
+
+<BR>
 
 > O protótipo do aplicativa foi alterado, adicionando novas telas de navegação 
 >
