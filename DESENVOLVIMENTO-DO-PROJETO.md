@@ -22,3 +22,8 @@ Na tela 2, o "Menu", sua base está de acordo com o planejado, apenas precisando
 
 * TELA 3
 De acordo com o protótipo, a tela 3 foi a que ficou mais diferente, sendo somente um alicerce para o que há de vir, há a necessidade de incluir as informações sobre os pratos típicos e restaurantes. Elaborando o layout de acordo com o protótipo.
+
+
+<BR>
+
+# Descrição do desenvolvimento - PARTE 2 
