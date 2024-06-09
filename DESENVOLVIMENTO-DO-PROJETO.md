@@ -34,7 +34,7 @@ O Layout da tela dos restaurantes foi melhorado, adicionamos um slides_carrossel
 
 <BR> 
 
-* TELA DE lOGIN Ou CADASTRO:
+* TELA DE lOGIN OU CADASTRO:
 > 
 Ao clicar em favotitar o usuário sera direcionado a tela de login (Email e Telefone), caso não tenha, irá precisar se cadastrar primeiro (Email, Telefone e Senha). O usuário irá preencher com seus dados e sua respectiva senha no login, assim sendo direcionado para seu perfil, podendo acessar seus dados e favoritos. 
 
