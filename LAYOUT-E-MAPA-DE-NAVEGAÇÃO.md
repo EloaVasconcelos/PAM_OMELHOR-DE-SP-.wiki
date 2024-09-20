@@ -1,26 +1,21 @@
 <BR><br>
 
 # PRÓTOTIPO DO APLICATIVO
- 
 
-![1](https://github.com/user-attachments/assets/fd9dac59-8f1c-43d2-9280-586750870ec8)
+![1](https://github.com/user-attachments/assets/7bcb8ebc-b180-4ea7-b5bf-b39a11a65103)
 
-![2](https://github.com/user-attachments/assets/82bb6314-cec4-4b9e-8529-0835092afd9e)
+![2](https://github.com/user-attachments/assets/1a6c6ef3-859f-49ad-904e-b5a052a16e09)
 
-![3](https://github.com/user-attachments/assets/2b20489e-7700-4c23-9270-fb288b3a3f87)
-
+![3](https://github.com/user-attachments/assets/369488a4-edea-4316-ab2a-5941bc84dcda)
 
 <BR><BR> 
 
 # MAPA DE NAVEGAÇÃO
 
-![1](https://github.com/user-attachments/assets/93731955-fb59-4029-8d62-99312e6fd50c)
+![1](https://github.com/user-attachments/assets/cd5dd4bf-11dc-4fed-a031-e079e3d0721f)
 
-![2](https://github.com/user-attachments/assets/1518f790-03b5-47ea-8cee-d35d255336c6)
+![2](https://github.com/user-attachments/assets/9deceea6-4ba0-4492-b579-f5758d1b5b53)
 
-![3](https://github.com/user-attachments/assets/eb737386-cca6-41fb-80a7-fdc0785d2d72)
+![3](https://github.com/user-attachments/assets/0388ce36-35f2-42f4-af6b-1b51a3c9fedd)
 
-![4](https://github.com/user-attachments/assets/b3827b22-0f67-4871-b439-dad582c4ce0a)
-
-![5](https://github.com/user-attachments/assets/145dc5e4-aa46-48da-a35d-bd2762145f89)
-
+![4](https://github.com/user-attachments/assets/f365947c-9aac-4081-b598-24bcb259c8a1)
